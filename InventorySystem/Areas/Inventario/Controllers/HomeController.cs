@@ -1,9 +1,10 @@
-using InventorySystem.Models;
+using InventorySystem.Modelos.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
-namespace InventorySystem.Controllers
+namespace InventorySystem.Areas.Inventario.Controllers
 {
+    [Area("Inventario")]
     public class HomeController : Controller
     {
         public IActionResult Index()

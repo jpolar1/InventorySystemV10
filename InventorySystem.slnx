@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="InventorySystem.AccesoDatos/InventorySystem.AccesoDatos.csproj" Id="17d8b242-369d-42fa-b1c2-4ae45b317484" />
+  <Project Path="InventorySystem.Modelos/InventorySystem.Modelos.csproj" Id="41ba9531-cc23-4bfc-b7bf-7d3a31100d8f" />
+  <Project Path="InventorySystem.Utilidades/InventorySystem.Utilidades.csproj" Id="22b7abd3-c1f0-4d7b-86b1-0328d4af8045" />
   <Project Path="InventorySystem/InventorySystem.csproj" />
 </Solution>
